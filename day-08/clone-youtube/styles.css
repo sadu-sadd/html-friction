@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.bar {
+  display: flex;
+  height: 56px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  align-items: center;
+  padding: 0 16px;
+}
+
+.left,
+.right,
+.middle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.middle {
+  flex: 1;
+  justify-content: center;
+  gap: 16px;
+}
+
+.search {
+  flex: 1;
+  display: flex;
+  max-width: 640px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.search input {
+  flex: 1;
+  border: none;
+  padding: 0 10px;
+}
+
+.search button {
+  border: none;
+  border-left: 1px solid #ccc;
+  padding: 0 16px;
+  background: #f2f2f2;
+}
+
+.mic,
+.avatar {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #eee;
+}
