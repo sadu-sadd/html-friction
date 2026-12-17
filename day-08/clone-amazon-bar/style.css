@@ -7,3 +7,67 @@ button,
 input {
   font: inherit;
 }
+
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 20px;
+  background-color: #2a3645;
+  color: #fff;
+}
+
+.deliver,
+.account {
+  display: flex;
+  flex-direction: column;
+}
+
+.search {
+  flex: 1;
+  display: flex;
+}
+
+.search input {
+  flex: 1;
+  padding: 8px 16px;
+  border: none;
+}
+
+.search .all {
+  background-color: #cecdcb;
+  border: none;
+  border-radius: 8px 0 0 8px;
+  width: 40px;
+}
+
+.search .search-icon {
+  background-color: #febd68;
+  border: none;
+  border-radius: 0 8px 8px 0;
+  width: 40px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #fff;
+}
+
+.account {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  color: #fff;
+}
+
+.cart {
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  color: #fff;
+}
