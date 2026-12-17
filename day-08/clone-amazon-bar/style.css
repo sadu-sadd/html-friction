@@ -71,3 +71,12 @@ input {
   text-decoration: none;
   color: #fff;
 }
+
+.version-b .search {
+  flex: 0 0 300px;
+  width: 300px;
+}
+
+.version-b .account {
+  margin-left: auto;
+}
